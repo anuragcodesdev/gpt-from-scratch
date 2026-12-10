@@ -9,7 +9,7 @@ Data: tiny Shakespeare ([link](https://raw.githubusercontent.com/karpathy/char-r
 - We load the data
 - we get the set of all the data in this text, so we have a unique group of all chars, then we convert it into a list, from which we can sort the specific list itself.
 - We then get the length of that list which gives us that vocab size.
-- We can view the speciifc letters themselves in this dict using a arbitrary join on all the chars in the dict with an empty string.
+- We can view the specific letters themselves in this dict using an arbitrary join on all the chars in the dict with an empty string.
 
 ## 2. Tokenizer: encode/decode
 
@@ -22,7 +22,7 @@ Data: tiny Shakespeare ([link](https://raw.githubusercontent.com/karpathy/char-r
 * Short sequences mean the model sees more text within its context window (`block_size`).
 * A big vocab means a bigger embedding table and output layer, so more parameters.
 
-- We will aim to utulise the pytorch library, specifically the torch.tendor. We'll create a data tensor utilise the torch.tensor (encode(text), dtype=torch.long))
+- We will use the PyTorch library, specifically torch.tensor. We create the data tensor with torch.tensor(encode(text), dtype=torch.long).
 
 
 ## 3. Train/val split
