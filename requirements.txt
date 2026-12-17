@@ -20,6 +20,7 @@ networkx==3.7
 numpy==2.5.5
 packaging==26.4
 parso==0.8.8
+pillow==13.0.0
 platformdirs==4.14.10
 prompt_toolkit==3.0.53
 psutil==7.2.2
@@ -31,6 +32,7 @@ setuptools==84.2.1
 stack-data==0.6.3
 sympy==1.14.0
 torch==2.15.0
+torchvision==0.29.2
 tornado==6.6.2
 traitlets==5.16.1
 typing_extensions==4.16.0
